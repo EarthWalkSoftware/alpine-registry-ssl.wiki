@@ -114,14 +114,14 @@ _____________________
  https://hub.docker.com/r/earthwalksoftware/docker-registry-ssl/
 
 _____________________
-
-by Jay Wheeler, EarthWalk Software
-2017-10-01.
-_____________________
-
 #### Licensed by Academic Free License v 3.0  
 
  Read the license at 
     https://github.com/EarthWalkSoftware/alpine-registry-ssl/wiki/License
 _____________________
+
+by Jay Wheeler, EarthWalk Software
+2017-10-01.
+_____________________
+
 
