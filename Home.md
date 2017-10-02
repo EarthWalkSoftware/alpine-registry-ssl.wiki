@@ -106,16 +106,10 @@ There are 3 types of command-line options:
 #### Numeric (0.0.1)
    The highest numeric tag version corresponds to the "latest" version.  Lower numeric tags represent older versions, available under the Tags selection at the top of the page.
 
----------------------
-#### Get the source from GitHub:  
- https://github.com/EarthWalkSoftware/alpine-registry-ssl
-
 _____________________
 
 #### Get the source from GitHub:  
  https://github.com/EarthWalkSoftware/alpine-registry-ssl
-
-_____________________
 
 #### Get the docker image from Docker Hub:
  https://hub.docker.com/r/earthwalksoftware/docker-registry-ssl/
