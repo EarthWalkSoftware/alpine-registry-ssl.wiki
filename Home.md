@@ -1,13 +1,13 @@
 ## Overview of docker-registry-ssl
 *docker-registry-ssl* creates a temporary Alpine Linux container, based upon *nimmis/alpine-micro*, that implements an interactive console-based ssl certificate generator using openssl.  The generated certificates are stored in a user-specified folder, and the ca.crt certificate is stored in the required docker folder.
 
-This document gives an overview of how to install and run the docker-registry-ssl container. For more in-depth details, visit (still under construction).
+This document gives an overview of how to install and run the docker-registry-ssl container. The docker image can be found at
 
-#### EarthWalkSoftware/alpine-registry-ssl on GitHub
- https://github.com/EarthWalkSoftware/alpine-registry-ssl
+#### earthwalksoftware/docker-registry-ssl on Docker Hub
+ https://hub.docker.com/r/earthwalksoftware/docker-registry-ssl/
 ____________
 #### NOTES:  
-1. The *alpine-registry-ssl* site referenced below (most notably, reference to the *wiki*) is still under construction.  
+1. This *wiki* is under construction. (Oct. 10, 2017)  
 2. The current docker pull should contain the current *testing tag* (*0.0.1*), not the *development tag* (*dev*). 
 
  pull earthwalksoftware/docker-registry-ssl:0.0.1  
@@ -71,6 +71,7 @@ There are 3 types of command-line options:
   #### /crts
 
    The path to the external (docker host) folder to place the generated certificates.  If not provided, NO CERTIFICATES WILL BE GENERATED.  
+
   #### /docker
 
    The path to the folder to store the ca.crt certificate for the specified domain.  The default is /etc/docker/certs.d
@@ -111,9 +112,13 @@ There are 3 types of command-line options:
 
 _____________________
 
-For details about the scripts, and how to customize the docker image and source, visit  
+#### Get the source from GitHub:  
+ https://github.com/EarthWalkSoftware/alpine-registry-ssl
 
-https://github.com/EarthWalkSoftware/alpine-registry-ssl/wiki  
+_____________________
+
+#### Get the docker image from Docker Hub:
+ https://hub.docker.com/r/earthwalksoftware/docker-registry-ssl/
 
 _____________________
 
