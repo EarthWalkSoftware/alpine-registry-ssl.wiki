@@ -1,4 +1,3 @@
-## Overview of docker-registry-ssl
 *docker-registry-ssl* creates a temporary Alpine Linux container, based upon *nimmis/alpine-micro*, that implements an interactive console-based ssl certificate generator using openssl.  The generated certificates are stored in a user-specified folder, and the ca.crt certificate is stored in the required docker folder.
 
 This document gives an overview of how to install and run the docker-registry-ssl container. The docker image can be found at
