@@ -29,7 +29,7 @@ ______________
                -v /etc/docker/certs.d:/docker \
            earthwalksoftware/docker-registry-ssl:0.0.1
 
-**Copy the command above to an editor and modify the REG_DOMAIN and REG_PORT to match your needs.**  
+**Copy the command above to an editor and modify the REG_DOMAIN and REG_PORT settings to match your needs.**  
 
 Two certificates, *domain.key* and *domain.crt*, will be placed in the *.certs* folder of the $HOME directory.   
 
