@@ -29,7 +29,9 @@ ______________
                -v /etc/docker/certs.d:/docker \
            earthwalksoftware/docker-registry-ssl:0.0.1
 
-Two certificates, *domain.key* and *domain.crt*, will be placed in the *.certs* folder of the user's home directory.   
+**Copy the command above to an editor and modify the REG_DOMAIN and REG_PORT to match your needs.**  
+
+Two certificates, *domain.key* and *domain.crt*, will be placed in the *.certs* folder of the $HOME directory.   
 
 A folder named *internet.lan:5000*, containing *ca.crt* copied from *domain.crt*, will be placed in the /etc/docker/certs.d folder (/etc/docker/certs.d/internet.lan:5000/ca.crt).  The internet.lan:5000 folder must be copied to the same location on each docker host requiring access to the private docker registry.
 
