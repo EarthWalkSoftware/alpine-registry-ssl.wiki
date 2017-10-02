@@ -9,7 +9,7 @@ ____________
 1. This *wiki* is under construction. (Oct. 10, 2017)  
 2. The current docker pull should contain the current *testing tag* (*0.0.1*), not the *development tag* (*dev*). 
 
- pull earthwalksoftware/docker-registry-ssl:0.0.1  
+    pull earthwalksoftware/docker-registry-ssl:0.0.1  
 
 3. No *latest* tag (*latest*) is available until *0.0.1* has completed testing.  Refer to *Versioning*, below.
 ______________
